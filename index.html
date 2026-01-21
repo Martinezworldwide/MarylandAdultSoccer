@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Maryland 7v7 Stability Program — Sponsors + Players</title>
+  <meta name="description" content="Sponsor a stable Maryland 7v7 team program (Men, Men 30+, Men 40+) with consistent facility time and structured operations." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --panel:#0f1b33;
+      --panel2:#0c172c;
+      --text:#e8eefc;
+      --muted:#b8c4e6;
+      --accent:#6ee7ff;
+      --accent2:#a78bfa;
+      --good:#34d399;
+      --warn:#fbbf24;
+      --border: rgba(255,255,255,.12);
+      --shadow: 0 18px 55px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1120px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:radial-gradient(1200px 800px at 20% 0%, rgba(110,231,255,.16), transparent 55%),
+                                  radial-gradient(900px 600px at 90% 20%, rgba(167,139,250,.14), transparent 60%),
+                                  var(--bg);
+              color:var(--text); font: 16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter: blur(12px);
+      background: rgba(11,18,32,.72);
+      border-bottom:1px solid var(--border);
+    }
+    .nav{
+      max-width:var(--max); margin:0 auto; padding:14px 18px;
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px; min-width: 240px;
+    }
+    .logo{
+      width:38px;height:38px;border-radius:12px;
+      background: linear-gradient(135deg, rgba(110,231,255,.9), rgba(167,139,250,.9));
+      box-shadow: 0 10px 30px rgba(110,231,255,.14);
+    }
+    .brand h1{font-size:14px;margin:0;letter-spacing:.4px}
+    .brand .sub{font-size:12px;color:var(--muted);margin:0}
+    .links{display:flex; flex-wrap:wrap; gap:10px; justify-content:flex-end}
+    .links button, .links a.btn{
+      background: rgba(255,255,255,.06);
+      border:1px solid var(--border);
+      color:var(--text);
+      padding:9px 12px;
+      border-radius: 999px;
+      cursor:pointer;
+      transition: transform .12s ease, background .12s ease;
+      font-weight:600;
+    }
+    .links button:hover,.links a.btn:hover{transform: translateY(-1px); background: rgba(255,255,255,.09); text-decoration:none}
+    .links a.primary{
+      background: linear-gradient(135deg, rgba(110,231,255,.9), rgba(167,139,250,.9));
+      border:0;
+      color:#081024;
+    }
+
+    main{max-width:var(--max); margin:0 auto; padding: 28px 18px 70px;}
+    .hero{
+      display:grid; grid-template-columns: 1.15fr .85fr; gap:18px; align-items:stretch;
+      margin-top: 14px;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px;
+    }
+    .hero h2{margin:0 0 10px; font-size: 34px; line-height:1.12}
+    .hero p{margin:0 0 14px; color: var(--muted)}
+    .pillrow{display:flex; flex-wrap:wrap; gap:10px; margin-top:12px}
+    .pill{
+      padding:8px 10px; border-radius:999px;
+      background: rgba(110,231,255,.10);
+      border:1px solid rgba(110,231,255,.22);
+      font-weight:700; font-size: 12px;
+    }
+    .pill.alt{
+      background: rgba(167,139,250,.10);
+      border:1px solid rgba(167,139,250,.22);
+    }
+    .ctaRow{display:flex; flex-wrap:wrap; gap:10px; margin-top: 14px}
+    .cta{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+      font-weight: 800;
+      cursor:pointer;
+    }
+    .cta.primary{
+      border:0;
+      background: linear-gradient(135deg, rgba(110,231,255,.9), rgba(167,139,250,.9));
+      color:#081024;
+    }
+    .cta:active{transform: translateY(1px)}
+    .miniGrid{
+      display:grid; grid-template-columns: 1fr 1fr; gap:12px;
+      margin-top: 12px;
+    }
+    .metric{
+      padding: 14px; border-radius: 14px;
+      background: rgba(0,0,0,.18);
+      border: 1px solid var(--border);
+    }
+    .metric .k{font-size: 12px; color: var(--muted); margin:0}
+    .metric .v{font-size: 18px; font-weight: 900; margin:2px 0 0}
+    .metric .d{font-size: 12px; color: var(--muted); margin:6px 0 0}
+
+    .section{margin-top: 18px}
+    .section h3{margin:0 0 10px; font-size: 18px}
+    .grid3{display:grid; grid-template-columns: repeat(3, 1fr); gap:12px}
+    .grid2{display:grid; grid-template-columns: repeat(2, 1fr); gap:12px}
+    .item{
+      padding: 14px; border-radius: 14px;
+      background: rgba(0,0,0,.18);
+      border: 1px solid var(--border);
+      min-height: 120px;
+    }
+    .item h4{margin:0 0 6px; font-size: 14px}
+    .item p{margin:0; color: var(--muted); font-size: 13px}
+    .tag{
+      display:inline-block;
+      margin-top: 10px;
+      font-size: 12px;
+      font-weight:800;
+      padding: 6px 10px;
+      border-radius:999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+    }
+    .tag.good{border-color: rgba(52,211,153,.35); background: rgba(52,211,153,.10)}
+    .tag.warn{border-color: rgba(251,191,36,.35); background: rgba(251,191,36,.10)}
+
+    .split{
+      display:grid; grid-template-columns: 1fr 1fr; gap:12px;
+    }
+
+    form{
+      display:grid; gap:10px;
+      margin-top: 8px;
+    }
+    label{font-size: 12px; color: var(--muted); font-weight: 700}
+    input, select, textarea{
+      width:100%;
+      padding: 11px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(0,0,0,.20);
+      color: var(--text);
+      outline:none;
+    }
+    textarea{min-height: 110px; resize: vertical}
+    .row2{display:grid; grid-template-columns: 1fr 1fr; gap:10px}
+    .formActions{display:flex; gap:10px; flex-wrap:wrap; margin-top: 6px}
+    .small{font-size: 12px; color: var(--muted); margin-top: 8px}
+    .status{
+      display:none;
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(0,0,0,.22);
+      color: var(--text);
+      font-weight: 700;
+    }
+    .status.show{display:block}
+    .status.ok{border-color: rgba(52,211,153,.45); background: rgba(52,211,153,.10)}
+    .status.err{border-color: rgba(251,113,133,.45); background: rgba(251,113,133,.10)}
+    footer{
+      max-width:var(--max); margin: 18px auto 0; padding: 0 18px 40px;
+      color: var(--muted); font-size: 12px;
+    }
+
+    @media (max-width: 980px){
+      .hero{grid-template-columns: 1fr}
+      .grid3{grid-template-columns: 1fr}
+      .grid2{grid-template-columns: 1fr}
+      .split{grid-template-columns: 1fr}
+      .miniGrid{grid-template-columns: 1fr 1fr}
+    }
+    @media (max-width: 560px){
+      .miniGrid{grid-template-columns: 1fr}
+      .links{justify-content:flex-start}
+      .brand{min-width:auto}
+      .hero h2{font-size: 28px}
+    }
+  </style>
+</head>
+
+<body>
+<header>
+  <div class="nav">
+    <div class="brand">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <h1>Maryland 7v7 Stability Program</h1>
+        <p class="sub">Men • Men 30+ • Men 40+ — consistent facility time + stable roster</p>
+      </div>
+    </div>
+
+    <div class="links">
+      <button data-jump="#why">Why it works</button>
+      <button data-jump="#sponsor">Sponsor</button>
+      <button data-jump="#players">Players</button>
+      <a class="btn primary" href="#apply">Apply / Contact</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="card">
+      <h2>Turn local “top-ranked soccer credibility” into a stable 7v7 program sponsors are proud to back.</h2>
+      <p>
+        We’re building a reliable, year-round 7v7 structure in Maryland with consistent facility time, consistent teams,
+        and consistent operations — so sponsors get predictable visibility and players get predictable soccer.
+      </p>
+
+      <div class="pillrow">
+        <span class="pill">Stable facility slot</span>
+        <span class="pill alt">Stable roster + attendance</span>
+        <span class="pill">Men</span>
+        <span class="pill alt">Men 30+</span>
+        <span class="pill">Men 40+</span>
+      </div>
+
+      <div class="ctaRow">
+        <button class="cta primary" data-jump="#sponsor">Sponsor the Build</button>
+        <button class="cta" data-jump="#players">Join as a Player</button>
+        <button class="cta" id="copyPitchBtn">Copy Sponsor Pitch</button>
+      </div>
+
+      <div class="miniGrid" aria-label="Program targets">
+        <div class="metric">
+          <p class="k">Goal</p>
+          <p class="v">Stable weekly 7v7 slots</p>
+          <p class="d">Same facility • same days • clear schedule</p>
+        </div>
+        <div class="metric">
+          <p class="k">Sponsor value</p>
+          <p class="v">Predictable local impressions</p>
+          <p class="d">On-site presence + social + email updates</p>
+        </div>
+        <div class="metric">
+          <p class="k">Operations</p>
+          <p class="v">Roster discipline</p>
+          <p class="d">Attendance rules + subs pipeline</p>
+        </div>
+        <div class="metric">
+          <p class="k">Divisions</p>
+          <p class="v">Men / 30+ / 40+</p>
+          <p class="d">Age-group stability = long-term retention</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="why">
+      <h3>Why sponsors like this</h3>
+      <div class="grid2">
+        <div class="item">
+          <h4>“Number 1 energy” without the fluff</h4>
+          <p>We don’t claim to be #1 at everything. We use real local excellence as a trust signal: disciplined operations, consistent participation, and a professional presentation.</p>
+          <span class="tag good">Trust + repeat exposure</span>
+        </div>
+        <div class="item">
+          <h4>Stable schedule = stable audience</h4>
+          <p>Sponsors win when the same people show up every week. We build that with facility consistency and roster standards.</p>
+          <span class="tag good">Predictability</span>
+        </div>
+        <div class="item">
+          <h4>3 teams, one sponsor package</h4>
+          <p>Men, Men 30+, Men 40+ gives a wider reach while keeping a single operational system.</p>
+          <span class="tag">Broader reach</span>
+        </div>
+        <div class="item">
+          <h4>Local facility presence</h4>
+          <p>On-site banner/table + team kit branding = real visibility in a real community space.</p>
+          <span class="tag warn">Physical + digital</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPONSOR SECTION -->
+  <section class="section card" id="sponsor">
+    <h3>Sponsor the Build: what your funding does</h3>
+
+    <div class="grid3">
+      <div class="item">
+        <h4>Facility time (the foundation)</h4>
+        <p>Lock in consistent weekly field slots at a Maryland SoccerPlex-style facility so teams have a predictable home.</p>
+        <span class="tag good">Stability</span>
+      </div>
+      <div class="item">
+        <h4>Uniforms + branding</h4>
+        <p>Clean kits with your logo. Simple, professional photos. Social posts with a consistent sponsor mention.</p>
+        <span class="tag">Visibility</span>
+      </div>
+      <div class="item">
+        <h4>Operations + growth</h4>
+        <p>Ref fees (if used), match balls, pinnies, roster tools, and a sub pool to keep games full every week.</p>
+        <span class="tag">Reliability</span>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Sponsorship tiers (edit the numbers to match reality)</h3>
+      <div class="grid3">
+        <div class="item">
+          <h4>Bronze — $250 / month</h4>
+          <p>Logo on website + weekly sponsor mention + quarterly impact update.</p>
+          <span class="tag">Entry sponsor</span>
+        </div>
+        <div class="item">
+          <h4>Silver — $500 / month</h4>
+          <p>All Bronze + logo on training tops + 1 on-site sponsor day per quarter.</p>
+          <span class="tag good">Strong value</span>
+        </div>
+        <div class="item">
+          <h4>Gold — $1,000 / month</h4>
+          <p>All Silver + match-day banner/table + featured sponsor content + naming rights option.</p>
+          <span class="tag warn">Highest visibility</span>
+        </div>
+      </div>
+      <p class="small">
+        Tip: if you don’t want pricing on the page, remove the dollar amounts and label tiers as “Bronze / Silver / Gold” with “Ask for a proposal”.
+      </p>
+    </div>
+  </section>
+
+  <!-- PLAYER SECTION -->
+  <section class="section card" id="players">
+    <h3>Player recruitment: the stability rules</h3>
+
+    <div class="split">
+      <div class="item">
+        <h4>Who we want</h4>
+        <p>
+          Players who want a dependable weekly run, can communicate, and respect roster stability.
+          We’re building a program that lasts — not random pickup chaos.
+        </p>
+        <div class="pillrow">
+          <span class="pill">Reliable attendance</span>
+          <span class="pill alt">Team-first</span>
+          <span class="pill">Competitive</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <h4>What you get</h4>
+        <p>
+          Consistent facility time, consistent teammates, clear schedule, and structured team ops.
+          Men / 30+ / 40+ divisions help everyone find the right intensity.
+        </p>
+        <div class="pillrow">
+          <span class="pill">Weekly schedule</span>
+          <span class="pill alt">Sub pool</span>
+          <span class="pill">Uniform plan</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATION / CONTACT -->
+  <section class="section card" id="apply">
+    <h3>Apply / Contact</h3>
+    <p class="small">
+      This form works instantly on GitHub Pages. It can send a formatted email to you (no backend).
+      If you want submissions stored automatically, connect it to a Google Form or a simple server endpoint later.
+    </p>
+
+    <div class="split">
+      <div class="item">
+        <h4>Sponsor interest form</h4>
+        <form id="sponsorForm">
+          <div class="row2">
+            <div>
+              <label for="sponsorName">Name</label>
+              <input id="sponsorName" name="name" autocomplete="name" required />
+            </div>
+            <div>
+              <label for="sponsorEmail">Email</label>
+              <input id="sponsorEmail" name="email" type="email" autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="row2">
+            <div>
+              <label for="sponsorOrg">Business / Organization</label>
+              <input id="sponsorOrg" name="org" />
+            </div>
+            <div>
+              <label for="sponsorTier">Tier interest</label>
+              <select id="sponsorTier" name="tier">
+                <option value="Bronze">Bronze</option>
+                <option value="Silver">Silver</option>
+                <option value="Gold">Gold</option>
+                <option value="Custom">Custom</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="sponsorMsg">What outcome do you want from sponsoring?</label>
+            <textarea id="sponsorMsg" name="message" placeholder="Example: local brand visibility, community support, recruitment reach, on-site presence, etc."></textarea>
+          </div>
+
+          <div class="formActions">
+            <button class="cta primary" type="submit">Send sponsor inquiry</button>
+            <button class="cta" type="button" id="downloadOnePagerBtn">Download 1-page pitch</button>
+          </div>
+
+          <div id="sponsorStatus" class="status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="item">
+        <h4>Player interest form</h4>
+        <form id="playerForm">
+          <div class="row2">
+            <div>
+              <label for="playerName">Name</label>
+              <input id="playerName" name="name" autocomplete="name" required />
+            </div>
+            <div>
+              <label for="playerEmail">Email</label>
+              <input id="playerEmail" name="email" type="email" autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="row2">
+            <div>
+              <label for="playerDivision">Division</label>
+              <select id="playerDivision" name="division">
+                <option value="Men">Men</option>
+                <option value="Men 30+">Men 30+</option>
+                <option value="Men 40+">Men 40+</option>
+              </select>
+            </div>
+            <div>
+              <label for="playerPosition">Primary position</label>
+              <input id="playerPosition" name="position" placeholder="CB, CM, ST, GK, etc." />
+            </div>
+          </div>
+
+          <div>
+            <label for="playerMsg">Availability + experience</label>
+            <textarea id="playerMsg" name="message" placeholder="Days available, level played, strengths, and anything we should know."></textarea>
+          </div>
+
+          <div class="formActions">
+            <button class="cta primary" type="submit">Send player inquiry</button>
+            <button class="cta" type="button" id="copyPlayerTextBtn">Copy player invite text</button>
+          </div>
+
+          <div id="playerStatus" class="status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+
+    <p class="small">
+      Admin tip: replace <strong>YOUR_EMAIL_HERE</strong> in the script with your real email. If you want to route messages to different addresses (sponsors vs players), you can set two separate emails.
+    </p>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Maryland 7v7 Stability Program. Built on GitHub Pages. No tracking. No cookies.
+</footer>
+
+<script>
+  // ====== CONFIG ======
+  const CONFIG = {
+    sponsorEmailTo: "YOUR_EMAIL_HERE",
+    playerEmailTo: "YOUR_EMAIL_HERE",
+    programName: "Maryland 7v7 Stability Program",
+    facilityLine: "Stable Maryland SoccerPlex-style facility slot (weekly)",
+  };
+
+  // ====== NAV SCROLL ======
+  document.querySelectorAll("[data-jump]").forEach(el => {
+    el.addEventListener("click", () => {
+      const target = document.querySelector(el.getAttribute("data-jump"));
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  });
+
+  // ====== UTIL ======
+  const $ = (id) => document.getElementById(id);
+
+  function setStatus(el, type, msg){
+    el.className = "status show " + (type === "ok" ? "ok" : "err");
+    el.textContent = msg;
+  }
+
+  function buildMailto(to, subject, body){
+    const s = encodeURIComponent(subject);
+    const b = encodeURIComponent(body);
+    return `mailto:${encodeURIComponent(to)}?subject=${s}&body=${b}`;
+  }
+
+  function sanitizeLine(v){
+    return String(v || "").replace(/\r?\n/g, " ").trim();
+  }
+
+  // ====== SPONSOR FORM ======
+  $("sponsorForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const name = sanitizeLine($("sponsorName").value);
+    const email = sanitizeLine($("sponsorEmail").value);
+    const org = sanitizeLine($("sponsorOrg").value);
+    const tier = $("sponsorTier").value;
+    const message = $("sponsorMsg").value.trim();
+
+    if (!CONFIG.sponsorEmailTo || CONFIG.sponsorEmailTo === "YOUR_EMAIL_HERE"){
+      setStatus($("sponsorStatus"), "err", "Set your email in the script (CONFIG.sponsorEmailTo) before using the form.");
+      return;
+    }
+
+    const subject = `[Sponsor Inquiry] ${CONFIG.programName} — ${tier}`;
+    const body =
+`${CONFIG.programName} — Sponsor Inquiry
+
+Contact
+- Name: ${name}
+- Email: ${email}
+- Org: ${org || "(not provided)"}
+
+Interest
+- Tier: ${tier}
+- Program focus: ${CONFIG.facilityLine}
+- Teams: Men / Men 30+ / Men 40+
+
+Sponsor goals / notes
+${message || "(no message provided)"}
+
+Next step:
+Reply with your preferred time window and we’ll send a simple sponsorship proposal + visibility plan.
+`;
+
+    // Open email client (no backend required)
+    window.location.href = buildMailto(CONFIG.sponsorEmailTo, subject, body);
+    setStatus($("sponsorStatus"), "ok", "Opened your email client with a pre-filled sponsor inquiry.");
+    e.target.reset();
+  });
+
+  // ====== PLAYER FORM ======
+  $("playerForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const name = sanitizeLine($("playerName").value);
+    const email = sanitizeLine($("playerEmail").value);
+    const division = $("playerDivision").value;
+    const position = sanitizeLine($("playerPosition").value);
+    const message = $("playerMsg").value.trim();
+
+    if (!CONFIG.playerEmailTo || CONFIG.playerEmailTo === "YOUR_EMAIL_HERE"){
+      setStatus($("playerStatus"), "err", "Set your email in the script (CONFIG.playerEmailTo) before using the form.");
+      return;
+    }
+
+    const subject = `[Player Inquiry] ${CONFIG.programName} — ${division}`;
+    const body =
+`${CONFIG.programName} — Player Inquiry
+
+Player
+- Name: ${name}
+- Email: ${email}
+- Division: ${division}
+- Position: ${position || "(not provided)"}
+
+Availability / experience
+${message || "(no message provided)"}
+
+Notes:
+We’re building roster stability + consistent weekly facility time. If accepted, you’ll get schedule + attendance expectations.
+`;
+
+    window.location.href = buildMailto(CONFIG.playerEmailTo, subject, body);
+    setStatus($("playerStatus"), "ok", "Opened your email client with a pre-filled player inquiry.");
+    e.target.reset();
+  });
+
+  // ====== COPY BUTTONS ======
+  $("copyPitchBtn").addEventListener("click", async () => {
+    const text =
+`Sponsor the Maryland 7v7 Stability Program (Men / 30+ / 40+)
+
+We’re building a dependable weekly 7v7 structure with consistent facility time and roster discipline.
+Your sponsorship directly funds:
+- Locked weekly field time (the foundation)
+- Professional kits/branding + clean media
+- Operations (balls, pinnies, roster tools, sub pool)
+
+Sponsor benefits:
+- Predictable local visibility (on-site + digital)
+- Repeat impressions with the same community weekly
+- A clean, professional program that lasts
+
+Reply with your preferred sponsorship tier (Bronze/Silver/Gold/Custom) and we’ll send a one-page proposal.`;
+    try{
+      await navigator.clipboard.writeText(text);
+      alert("Copied sponsor pitch to clipboard.");
+    }catch(err){
+      alert("Clipboard blocked by browser. You can copy manually:\n\n" + text);
+    }
+  });
+
+  $("copyPlayerTextBtn").addEventListener("click", async () => {
+    const text =
+`We’re forming stable Maryland 7v7 teams: Men, Men 30+, Men 40+.
+Goal: consistent weekly facility time + consistent roster + structured operations.
+If you want reliable soccer (not random pickup), reply with:
+- Division (Men / 30+ / 40+)
+- Position
+- Availability
+- Experience level`;
+    try{
+      await navigator.clipboard.writeText(text);
+      alert("Copied player invite text.");
+    }catch(err){
+      alert("Clipboard blocked by browser. You can copy manually:\n\n" + text);
+    }
+  });
+
+  // ====== ONE-PAGER DOWNLOAD (GENERATED TXT FILE) ======
+  $("downloadOnePagerBtn").addEventListener("click", () => {
+    const onePager =
+`${CONFIG.programName} — Sponsor One-Pager
+
+Mission
+Build stable weekly 7v7 teams in Maryland (Men / Men 30+ / Men 40+) with consistent facility time and disciplined roster operations.
+
+Why this works for sponsors
+- Predictable, recurring local visibility
+- Repeat exposure to a stable community group
+- Clean program presentation (kits, photos, posts)
+- One sponsor package across 3 divisions
+
+What sponsorship funds
+1) Facility time (weekly locked slots)
+2) Uniforms/branding
+3) Operations (balls, pinnies, roster tools, sub pool, optional ref fees)
+
+Sponsor deliverables (sample)
+- Website logo placement + recurring sponsor mentions
+- Optional: training top/logo
+- Optional: on-site banner/table day
+- Quarterly impact update
+
+Next step
+Reply with Bronze/Silver/Gold/Custom and we’ll send a simple proposal and visibility plan.
+`;
+
+    const blob = new Blob([onePager], { type: "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "Maryland-7v7-Sponsor-OnePager.txt";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+  });
+
+  // Footer year
+  $("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
